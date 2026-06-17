@@ -174,7 +174,7 @@ For each 3D box (from PointPillars):
         COCO person         →  KITTI Pedestrian
         COCO bicycle/moto   →  KITTI Cyclist
 
-  4. Accept box only if BOTH conditions satisfied ✅
+  4. Accept box only if BOTH conditions are satisfied ✅
 ```
 
 **Why late fusion?**
@@ -200,11 +200,11 @@ For each 3D box (from PointPillars):
 
 | Scenario | Camera Only | LiDAR Only | **Fused** |
 |----------|-------------|------------|-----------|
-| Night-time | ❌ Poor | ✅ Good | ✅ Good |
-| Occlusion | ⚠️ Partial | ✅ Good | ✅ **Best** |
-| Long range (>40m) | ✅ Good | ⚠️ Sparse | ✅ Good |
-| Class identification | ✅ Excellent | ⚠️ Limited | ✅ **Excellent** |
-| 3D localisation | ❌ None | ✅ Excellent | ✅ **Excellent** |
+| Night-time |  Poor |  Good |  Good |
+| Occlusion |  Partial |  Good |  **Best** |
+| Long range (>40m) |  Good |  Sparse |  Good |
+| Class identification |  Excellent |  Limited |  **Excellent** |
+| 3D localisation |  None | Excellent |  **Excellent** |
 | False positive rate | High | Medium | **Lowest** |
 
 ### BEV Grid Specification
@@ -220,42 +220,9 @@ For each 3D box (from PointPillars):
 
 ---
 
-## 🗂️ Project Structure
 
-```
-multimodal-3d-detection/
-│
-├── 📓 Multi_Modal_3D_Object_Detection_KITTI_Complete.ipynb
-│   ├── Cell 00  — Data extraction
-│   ├── Cell 01  — Folder verification
-│   ├── Cell 02  — Install dependencies
-│   ├── Cell 03  — Mount Google Drive
-│   ├── Cell 04  — Load KITTI frame
-│   ├── Cell 05  — (reserved)
-│   ├── Cell 06  — LiDAR→Image projection
-│   ├── Cell 07  — YOLOv8 inference
-│   ├── Cell 08  — Semantic label assignment to points
-│   ├── Cell 09  — Coloured point cloud visualisation
-│   ├── Cell 10  — load_velodyne / load_calib helpers
-│   ├── Cell 11  — PointPillars model build + checkpoint
-│   ├── Cell 12  — PointPillars inference + decode
-│   ├── Cell 13  — 3D box projection onto camera
-│   ├── Cell 14  — Late fusion (YOLO ∩ PointPillars)
-│   ├── Cell 15  — Final BEV + camera visualisation
-│   ├── Cell 16  — Summary metrics table
-│   ├── Cell 17  — 20-frame GIF generation
-│   └── Cell 18  — Professional MP4 demo video
-│
-├── 📁 assets/
-│   ├── kitti_fusion_demo.gif
-│   └── kitti_fusion_demo_h264.mp4
-│
-└── 📄 README.md
-```
 
----
-
-## ⚡ Quick Start
+##  Quick Start
 
 ### 1. Open in Google Colab
 
@@ -270,19 +237,12 @@ sensorfusion/
     ├── data_object_image_2/training/   ← .png files
     ├── data_object_velodyne/training/  ← .bin files
     └── data_object_calib/training/     ← .txt files
-```
 
-### 3. Run All Cells
-
-```
-Runtime → Run all  (Ctrl+F9)
-```
-
-> ⏱️ Full pipeline on 20 frames: ~4 minutes on T4 GPU
+>  Full pipeline on 20 frames: ~4 minutes on T4 GPU
 
 ---
 
-## 🔬 Technical Deep-Dive
+##  Technical Deep-Dive
 
 ### PointPillars: LiDAR as a 2D Problem
 
@@ -330,7 +290,7 @@ Each point in a pillar is encoded as:
 
 ---
 
-## 🎓 Academic Context
+##  Academic Context
 
 This project is developed as part of doctoral research in **meta-learning for Advanced Driver Assistance Systems (ADAS)** at the University of Granada, in collaboration with Infineon Technologies AG.
 
@@ -344,7 +304,7 @@ This project is developed as part of doctoral research in **meta-learning for Ad
 
 ---
 
-## 🛠️ Dependencies
+##  Dependencies
 
 ```python
 # Core
@@ -364,7 +324,7 @@ pykitti                # KITTI dataset utilities
 
 ---
 
-## 💡 Advantages Over Single-Modality Detection
+##  Advantages Over Single-Modality Detection
 
 ```
                     CAMERA ONLY          LIDAR ONLY         THIS PROJECT
@@ -381,7 +341,7 @@ Real-time capable   ✓ Yes (YOLOv8n)      ✓ Yes (PP)         ✓ Yes
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [x] YOLOv8 2D detection pipeline
 - [x] PointPillars 3D detection (pure PyTorch)
@@ -396,13 +356,13 @@ Real-time capable   ✓ Yes (YOLOv8n)      ✓ Yes (PP)         ✓ Yes
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
 ---
 
-## 🙏 Acknowledgements
+##  Acknowledgements
 
 | Resource | Link |
 |----------|------|
@@ -421,6 +381,6 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fo
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e90ff,50:0a3d62,100:0d1117&height=100&section=footer" width="100%"/>
 
-*Built with ❤️ for autonomous driving research*
+*Built with  for autonomous driving research*
 
 </div>
