@@ -1,7 +1,7 @@
 
 ---
 
-## 🎬 Live Demo
+##  Live Demo
 
 <div align="center">
 
@@ -16,7 +16,7 @@ https://github.com/VasuTammisetti/lidar-camera-fusion-3d-detection-kitti/assets/
 </div>
 ---
 
-## 📦 Dataset
+##  Dataset
 
 The KITTI subset used in this project is publicly available on Zenodo:
 
@@ -26,33 +26,33 @@ The KITTI subset used in this project is publicly available on Zenodo:
 
 The archive contains pre-organised `data_object_image_2`, `data_object_velodyne`, and `data_object_calib` folders ready to use directly with this notebook.
 
-> **📝 Note:** The YOLOv8 model used in this pipeline was fine-tuned on KITTI using
+> ** Note:** The YOLOv8 model used in this pipeline was fine-tuned on KITTI using
 > **meta-learning** (Meta-YOLO), enabling strong performance from very few labelled examples.
 > If you replace it with a standard YOLOv8 trained from scratch, you may need significantly
 > more annotated data to achieve comparable detection quality — particularly for
 > Pedestrian and Cyclist classes which are underrepresented in typical training splits.
 ---
-## 🧠 What Is Sensor Fusion and Why Does It Matter?
+##  What Is Sensor Fusion and Why Does It Matter?
 
 Modern autonomous vehicles rely on **multiple sensors simultaneously** — cameras capture rich texture and colour, while LiDAR captures precise 3D geometry. Neither alone is sufficient:
 
 | Sensor | Strengths | Weaknesses |
 |--------|-----------|------------|
-| 📷 **Camera** | Colour, texture, semantic class, 2D localisation | No depth, fails in rain/glare |
-| 📡 **LiDAR** | Precise 3D geometry, robust in dark/fog | No colour/texture, sparse at distance |
-| 🔀 **Fused** | Accurate 3D boxes + semantic class labels | Requires calibration, higher compute |
+|  **Camera** | Colour, texture, semantic class, 2D localisation | No depth, fails in rain/glare |
+|  **LiDAR** | Precise 3D geometry, robust in dark/fog | No colour/texture, sparse at distance |
+|  **Fused** | Accurate 3D boxes + semantic class labels | Requires calibration, higher compute |
 
 > **This project demonstrates that fusion consistently outperforms either modality alone** — reducing false positives by cross-validating 3D LiDAR detections against 2D camera semantics.
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │                     INPUT MODALITIES                            │
 │                                                                 │
-│   📷 Camera Image (1242×375)    📡 LiDAR Point Cloud (~120K pts)│
+│    Camera Image (1242×375)    LiDAR Point Cloud (~120K pts)│
 └──────────────┬──────────────────────────────┬───────────────────┘
                │                              │
                ▼                              ▼
@@ -88,13 +88,13 @@ Modern autonomous vehicles rely on **multiple sensors simultaneously** — camer
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 <table>
 <tr>
 <td width="50%">
 
-### 🎯 Detection Pipeline
+###  Detection Pipeline
 - **YOLOv8** for real-time 2D semantic detection on camera
 - **PointPillars** for fast 3D bounding box regression from LiDAR
 - **Late fusion** via 3D-to-image centre projection
@@ -103,10 +103,10 @@ Modern autonomous vehicles rely on **multiple sensors simultaneously** — camer
 </td>
 <td width="50%">
 
-### 📊 Visualisation
+### Visualisation
 - Projected **wireframe 3D boxes** on camera image
 - **Bird's-Eye View** with range rings and heading arrows
-- Per-class colour coding (🟢 Car / 🟠 Pedestrian / 🔵 Cyclist)
+- Per-class colour coding ( Car / Pedestrian /  Cyclist)
 - Intensity-mapped LiDAR point cloud overlay
 
 </td>
@@ -123,7 +123,7 @@ Modern autonomous vehicles rely on **multiple sensors simultaneously** — camer
 </td>
 <td width="50%">
 
-### 📦 Output
+###  Output
 - Annotated **MP4 video** (H.264, GitHub compatible)
 - **GIF** for README inline preview
 - Per-frame detection summary table
@@ -135,7 +135,7 @@ Modern autonomous vehicles rely on **multiple sensors simultaneously** — camer
 
 ---
 
-## 📐 Fusion Methodology: Late Fusion via Centre Projection
+##  Fusion Methodology: Late Fusion via Centre Projection
 
 The fusion strategy is deliberately **interpretable and modality-agnostic**:
 
@@ -151,7 +151,7 @@ For each 3D box (from PointPillars):
         COCO person         →  KITTI Pedestrian
         COCO bicycle/moto   →  KITTI Cyclist
 
-  4. Accept box only if BOTH conditions are satisfied ✅
+  4. Accept box only if BOTH conditions are satisfied 
 ```
 
 **Why late fusion?**
