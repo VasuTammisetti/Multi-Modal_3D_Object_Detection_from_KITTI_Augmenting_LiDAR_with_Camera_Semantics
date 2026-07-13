@@ -1,26 +1,3 @@
-<div align="center">
-
-<!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d62,100:1e90ff&height=200&section=header&text=Multi-Modal%203D%20Object%20Detection&fontSize=32&fontColor=ffffff&fontAlignY=38&desc=Augmenting%20LiDAR%20with%20Camera%20Semantics%20on%20KITTI&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
-
-<!-- BADGES -->
-<p>
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-2.10-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/YOLOv8-Ultralytics-00FFAA?style=for-the-badge&logo=yolo&logoColor=black"/>
-  <img src="https://img.shields.io/badge/KITTI-Dataset-FF6B35?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Google_Colab-T4_GPU-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge"/>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Task-3D_Object_Detection-blueviolet?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Modalities-Camera_%2B_LiDAR-blue?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Fusion-Late_Fusion-orange?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Classes-Car_%7C_Pedestrian_%7C_Cyclist-red?style=flat-square"/>
-</p>
-
-</div>
 
 ---
 
