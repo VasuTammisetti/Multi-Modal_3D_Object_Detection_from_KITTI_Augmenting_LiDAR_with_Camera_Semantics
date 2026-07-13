@@ -352,12 +352,3 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fo
 
 ---
 
-<div align="center">
-
-**PointPillars** · **YOLOv8** · **Late Fusion** · **KITTI** · **ADAS** · **3D Detection**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e90ff,50:0a3d62,100:0d1117&height=100&section=footer" width="100%"/>
-
-*Built with  for autonomous driving research*
-
-</div>
