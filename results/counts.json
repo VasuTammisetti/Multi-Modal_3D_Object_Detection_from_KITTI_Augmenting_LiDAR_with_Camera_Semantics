@@ -1,0 +1,80 @@
+{
+ "counts": {
+  "LiDAR only": {
+   "Car": {
+    "gt": 91,
+    "tp": 68,
+    "fp": 33
+   },
+   "Pedestrian": {
+    "gt": 22,
+    "tp": 15,
+    "fp": 8
+   },
+   "Cyclist": {
+    "gt": 4,
+    "tp": 3,
+    "fp": 0
+   }
+  },
+  "yolov8n hard gate": {
+   "Car": {
+    "gt": 91,
+    "tp": 67,
+    "fp": 25
+   },
+   "Pedestrian": {
+    "gt": 22,
+    "tp": 10,
+    "fp": 2
+   },
+   "Cyclist": {
+    "gt": 4,
+    "tp": 1,
+    "fp": 0
+   }
+  },
+  "yolov8s hard gate": {
+   "Car": {
+    "gt": 91,
+    "tp": 68,
+    "fp": 27
+   },
+   "Pedestrian": {
+    "gt": 22,
+    "tp": 13,
+    "fp": 2
+   },
+   "Cyclist": {
+    "gt": 4,
+    "tp": 0,
+    "fp": 0
+   }
+  }
+ },
+ "behaviour": {
+  "yolov8n": {
+   "boxes": 141,
+   "kept": 113,
+   "no_camera_box": 25,
+   "other_class": 3,
+   "tp_lost": 8,
+   "fp_removed": 14
+  },
+  "yolov8s": {
+   "boxes": 141,
+   "kept": 120,
+   "no_camera_box": 17,
+   "other_class": 4,
+   "tp_lost": 5,
+   "fp_removed": 12
+  }
+ },
+ "timing": {
+  "gpu": "Tesla T4",
+  "pointpillars_ms": 40.84790299998531,
+  "gate_ms": 0.12271800005692057,
+  "yolov8n_ms": 7.760430999951495,
+  "yolov8s_ms": 9.204982000028394
+ }
+}

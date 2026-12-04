@@ -1,0 +1,434 @@
+{
+ "yolov8n": {
+  "boxes": 141,
+  "kept": 113,
+  "FRR": 0.8014184397163121,
+  "SCS": 0.9741379310344828,
+  "PC": 0.9645390070921985,
+  "CMP": 0.8938053097345132,
+  "CMP_median_iou": 0.7977491881169045,
+  "rejected_no_camera_box": 25,
+  "rejected_other_class": 3,
+  "kept_by_range": {
+   "0-20 m": "56/68",
+   "20-40 m": "44/57",
+   ">= 40 m": "13/16"
+  },
+  "car_confirmations_by_overlap": {
+   "high overlap": {
+    "tp": 64,
+    "fp": 20,
+    "ignored": 7
+   },
+   "low overlap": {
+    "tp": 3,
+    "fp": 5,
+    "ignored": 1
+   }
+  },
+  "low_overlap_confirmations": [
+   {
+    "frame": 8,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 28.4,
+    "iou": 0.27,
+    "width_ratio": 0.9,
+    "height_ratio": 0.47,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 21,
+    "cls": "Car",
+    "status": "tp",
+    "z_m": 32.0,
+    "iou": 0.41,
+    "width_ratio": 0.92,
+    "height_ratio": 0.94,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 25,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 24.1,
+    "iou": 0.23,
+    "width_ratio": 0.75,
+    "height_ratio": 0.37,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 25,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 22.6,
+    "iou": 0.47,
+    "width_ratio": 0.89,
+    "height_ratio": 0.88,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 25,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 38.1,
+    "iou": 0.36,
+    "width_ratio": 0.69,
+    "height_ratio": 0.73,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 28,
+    "cls": "Pedestrian",
+    "status": "tp",
+    "z_m": 8.5,
+    "iou": 0.45,
+    "width_ratio": 2.18,
+    "height_ratio": 0.98,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 47,
+    "cls": "Car",
+    "status": "tp",
+    "z_m": 25.9,
+    "iou": 0.13,
+    "width_ratio": 0.5,
+    "height_ratio": 0.35,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 52,
+    "cls": "Car",
+    "status": "ignored",
+    "z_m": 28.3,
+    "iou": 0.49,
+    "width_ratio": 1.54,
+    "height_ratio": 1.32,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 76,
+    "cls": "Pedestrian",
+    "status": "tp",
+    "z_m": 9.2,
+    "iou": 0.48,
+    "width_ratio": 1.76,
+    "height_ratio": 1.18,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 76,
+    "cls": "Pedestrian",
+    "status": "tp",
+    "z_m": 7.5,
+    "iou": 0.41,
+    "width_ratio": 2.23,
+    "height_ratio": 1.1,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 89,
+    "cls": "Car",
+    "status": "tp",
+    "z_m": 12.4,
+    "iou": 0.06,
+    "width_ratio": 0.34,
+    "height_ratio": 0.28,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 93,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 21.0,
+    "iou": 0.06,
+    "width_ratio": 0.32,
+    "height_ratio": 0.3,
+    "at_border": true,
+    "camera_box_fits_other_lidar_box": true
+   }
+  ],
+  "centre_outside_image": [
+   {
+    "frame": 25,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 2.5,
+    "u_px": 1339.5,
+    "side": "right of the image"
+   },
+   {
+    "frame": 31,
+    "cls": "Car",
+    "status": "ignored",
+    "z_m": 2.28,
+    "u_px": 1593.0,
+    "side": "right of the image"
+   },
+   {
+    "frame": 50,
+    "cls": "Car",
+    "status": "ignored",
+    "z_m": 2.39,
+    "u_px": 1364.2,
+    "side": "right of the image"
+   },
+   {
+    "frame": 61,
+    "cls": "Car",
+    "status": "ignored",
+    "z_m": 11.13,
+    "u_px": -34.5,
+    "side": "left of the image"
+   },
+   {
+    "frame": 81,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 10.4,
+    "u_px": -14.4,
+    "side": "left of the image"
+   }
+  ],
+  "gate_flags_match_notebook": true
+ },
+ "yolov8s": {
+  "boxes": 141,
+  "kept": 120,
+  "FRR": 0.851063829787234,
+  "SCS": 0.967741935483871,
+  "PC": 0.9645390070921985,
+  "CMP": 0.8833333333333333,
+  "CMP_median_iou": 0.7853932139360182,
+  "rejected_no_camera_box": 17,
+  "rejected_other_class": 4,
+  "kept_by_range": {
+   "0-20 m": "56/68",
+   "20-40 m": "50/57",
+   ">= 40 m": "14/16"
+  },
+  "car_confirmations_by_overlap": {
+   "high overlap": {
+    "tp": 65,
+    "fp": 21,
+    "ignored": 8
+   },
+   "low overlap": {
+    "tp": 3,
+    "fp": 6,
+    "ignored": 0
+   }
+  },
+  "low_overlap_confirmations": [
+   {
+    "frame": 8,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 28.4,
+    "iou": 0.29,
+    "width_ratio": 0.9,
+    "height_ratio": 0.47,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 15,
+    "cls": "Pedestrian",
+    "status": "tp",
+    "z_m": 7.6,
+    "iou": 0.48,
+    "width_ratio": 1.84,
+    "height_ratio": 1.13,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 21,
+    "cls": "Car",
+    "status": "tp",
+    "z_m": 32.0,
+    "iou": 0.43,
+    "width_ratio": 0.84,
+    "height_ratio": 0.98,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 25,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 24.1,
+    "iou": 0.25,
+    "width_ratio": 0.74,
+    "height_ratio": 0.37,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 25,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 22.6,
+    "iou": 0.48,
+    "width_ratio": 0.85,
+    "height_ratio": 0.83,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 25,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 38.1,
+    "iou": 0.3,
+    "width_ratio": 0.74,
+    "height_ratio": 0.7,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 28,
+    "cls": "Pedestrian",
+    "status": "tp",
+    "z_m": 8.5,
+    "iou": 0.43,
+    "width_ratio": 2.26,
+    "height_ratio": 0.99,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 47,
+    "cls": "Car",
+    "status": "tp",
+    "z_m": 25.9,
+    "iou": 0.16,
+    "width_ratio": 0.62,
+    "height_ratio": 0.36,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 48,
+    "cls": "Pedestrian",
+    "status": "ignored",
+    "z_m": 31.0,
+    "iou": 0.35,
+    "width_ratio": 0.71,
+    "height_ratio": 0.88,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": true
+   },
+   {
+    "frame": 65,
+    "cls": "Pedestrian",
+    "status": "tp",
+    "z_m": 25.1,
+    "iou": 0.43,
+    "width_ratio": 1.89,
+    "height_ratio": 1.23,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 76,
+    "cls": "Pedestrian",
+    "status": "tp",
+    "z_m": 7.5,
+    "iou": 0.48,
+    "width_ratio": 1.94,
+    "height_ratio": 1.05,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 78,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 50.9,
+    "iou": 0.5,
+    "width_ratio": 1.59,
+    "height_ratio": 1.26,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 89,
+    "cls": "Car",
+    "status": "tp",
+    "z_m": 12.4,
+    "iou": 0.38,
+    "width_ratio": 2.38,
+    "height_ratio": 1.07,
+    "at_border": false,
+    "camera_box_fits_other_lidar_box": false
+   },
+   {
+    "frame": 93,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 21.0,
+    "iou": 0.06,
+    "width_ratio": 0.33,
+    "height_ratio": 0.3,
+    "at_border": true,
+    "camera_box_fits_other_lidar_box": true
+   }
+  ],
+  "centre_outside_image": [
+   {
+    "frame": 25,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 2.5,
+    "u_px": 1339.5,
+    "side": "right of the image"
+   },
+   {
+    "frame": 31,
+    "cls": "Car",
+    "status": "ignored",
+    "z_m": 2.28,
+    "u_px": 1593.0,
+    "side": "right of the image"
+   },
+   {
+    "frame": 50,
+    "cls": "Car",
+    "status": "ignored",
+    "z_m": 2.39,
+    "u_px": 1364.2,
+    "side": "right of the image"
+   },
+   {
+    "frame": 61,
+    "cls": "Car",
+    "status": "ignored",
+    "z_m": 11.13,
+    "u_px": -34.5,
+    "side": "left of the image"
+   },
+   {
+    "frame": 81,
+    "cls": "Car",
+    "status": "fp",
+    "z_m": 10.4,
+    "u_px": -14.4,
+    "side": "left of the image"
+   }
+  ],
+  "gate_flags_match_notebook": true
+ }
+}
